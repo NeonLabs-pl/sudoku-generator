@@ -65,3 +65,7 @@ W katalogu [`examples/`](examples/) są przykładowe pliki PDF:
 
 - `przyklad-9x9-trudny.pdf`: `python3 sudoku.py -n 8 -d trudny --seed 4`
 - `przyklad-6x6-sredni.pdf`: `python3 sudoku.py --size 6 -n 4 -d sredni --seed 4`
+
+## Licencja
+
+[MIT](LICENSE)
